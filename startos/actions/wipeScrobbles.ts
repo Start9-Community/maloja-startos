@@ -25,7 +25,7 @@ export const wipeScrobbles = sdk.Action.withoutInput(
       effects,
       { imageId: 'maloja' },
       sdk.Mounts.of().mountVolume({
-        volumeId: 'main',
+        volume: sdk.volumes.main,
         subpath: null,
         mountpoint: '/data',
         readonly: false,
