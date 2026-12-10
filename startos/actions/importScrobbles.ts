@@ -59,7 +59,7 @@ export const importScrobbles = sdk.Action.withInput(
         effects,
         { imageId: 'maloja' },
         sdk.Mounts.of().mountVolume({
-          volumeId: 'main',
+          volume: sdk.volumes.main,
           subpath: null,
           mountpoint: '/data',
           readonly: false,
